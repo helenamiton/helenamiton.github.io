@@ -1,0 +1,56 @@
+{
+ "survive": [
+  {
+   "match": "(2024) Cultural attraction"
+  },
+  {
+   "match": "The cultural transmission of tacit knowledge"
+  },
+  {
+   "match": "Culture without copying or selection"
+  },
+  {
+   "match": "cultural success of bloodletting"
+  }
+ ],
+ "constraints": [
+  {
+   "match": "The phonology of letter shapes"
+  },
+  {
+   "match": "abbreviation holds for individual characters"
+  },
+  {
+   "match": "The predictable evolution of letter shapes"
+  },
+  {
+   "match": "Graphic complexity in writing systems"
+  },
+  {
+   "match": "Motor constraints influence cultural evolution of rhythm"
+  },
+  {
+   "match": "A Forward Bias in Human Profile-Oriented Portraits"
+  },
+  {
+   "match": "When iconicity stands in the way of abbreviation"
+  },
+  {
+   "match": "Cognitive obstacles to pro-vaccination beliefs"
+  },
+  {
+   "match": "cultural success of bloodletting"
+  }
+ ],
+ "minds": [
+  {
+   "match": "(2026). Cultural Cognitive Scaffolding"
+  },
+  {
+   "match": "Cognitive technologies and their histories"
+  },
+  {
+   "match": "Complex technology requires cultural innovations"
+  }
+ ]
+}

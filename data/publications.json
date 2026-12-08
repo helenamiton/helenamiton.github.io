@@ -1,0 +1,292 @@
+[
+ {
+  "category": "Preprints / Working papers",
+  "items": [
+   {
+    "ref": "**Miton, H.**, (2026). Cultural Cognitive Scaffolding.",
+    "links": [
+     {
+      "label": "Preprint here",
+      "url": "https://osf.io/preprints/socarxiv/hvxq7_v2"
+     }
+    ]
+   },
+   {
+    "ref": "Lié-Panis, J., André, J. B., & **Miton, H.** (2026). Professionals of trust: Intermediaries concentrate exchanges, creating incentives for reliability. *PsyArXiv.*",
+    "links": [
+     {
+      "label": "Preprint here",
+      "url": "https://www.psyarxiv.org/preprint/wba23/v1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Peer-reviewed articles",
+  "items": [
+   {
+    "ref": "Herskind, L. L. P., Fusaroli, R., **Miton, H.**, & Riede, F. (2026). Cognitive affordances of South Scandinavian Mesolithic portable art as inferred from complexity and entropy measures. *Journal of Archaeological Science, 189*, 106546.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/herskind-2026-mesolithic-portable-art.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Chrisomalis, S., & **Miton, H.** (2026). Cognitive technologies and their histories. *Topics in Cognitive Science, 18*(1), 7–25.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/chrisomalis-miton-2026-cognitive-technologies.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, & Jackson, J.C. (2025). Complex technology requires cultural innovations for distributing cognition. *Trends in Cognitive Sciences.*",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-jackson-2025-distributing-cognition.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "François, P., Chalstrey, E., Reddish, J., Cioni, E., Holder, S., Hauser, J., Zsambok, J., Peruzzo, M., Kondor, D., Benam, M., **Miton, H.**, del Rio Chanona, M., Bennett, J., Hoyer, D., Whitehouse, H., & Turchin, P. (2025) The Polaris2025 Seshat Data Release. *Cliodynamics 16,* 2.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/francois-2025-polaris-seshat.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Smaldino, P., Russell, A., Zefferman, M., Donath, J., Foster, J., Guilbeault, D., Hilbert, M., Hobson, E., Lerman, K., **Miton, H.**, Moser, C., Lasser, J., Schmer-Galunder, S., Shapiro, J., Zhong, Q., Patt, D., (2025) Information Architectures: A Framework for Understanding Socio-Technical Systems, *npj Complexity, 2*(1), 13.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/smaldino-2025-information-architectures.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Kim, Y., Allassonniere-Tang, M., **Miton, H.**, & Morin, O. (2025). The phonology of letter shapes: Feature economy and informativeness in 43 writing systems. *Journal of Memory and Language, 142*, 104620.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/kim-2025-phonology-letter-shapes.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Koshevoy, A., **Miton, H.**, & Morin, O. (2023). Zipf’s law of abbreviation holds for individual characters across a broad range of writing systems. *Cognition, 238,* 105527.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/koshevoy-2023-zipf-abbreviation.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Youngblood, M., **Miton, H.**, Morin, O. (2023). Statistical signals of copying are robust to time-and space-averaging. *Evolutionary Human Sciences, 5*, e10.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/youngblood-2023-statistical-signals-copying.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, DeDeo, S. (2022). The cultural transmission of tacit knowledge. *Journal of the Royal Society Interface, 19*(195), 20220238.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-dedeo-2022-tacit-knowledge.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Srinivasa Desikan, B., Shimao, H., & **Miton, H.** (2022). Wikiartvectors: Style and color representations of artworks for cultural analysis via information theoretic measures. *Entropy, 24*(9), 1175.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/srinivasa-desikan-2022-wikiartvectors.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Acerbi, A., Charbonneau, M., **Miton, H.**, & Scott-Phillips, T. (2021). Culture without copying or selection. *Evolutionary Human Sciences, 3,* e50.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/acerbi-2021-culture-without-copying.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Taylor, W., Wang, J., Cao, J., Li, Y., Zang, C., **Miton, H.**, Chechushkov, I., Bayarsaikhan, J., Cook, R., Jones, E., Mijiddori, E., Odbaatar, T., Bayandelger, C., Morrison, B., Miller, B. (2021) Understanding early horse transport in eastern Eurasia through damage to the equine dentition. *Antiquity, 95*(384), 1478–1494.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/taylor-2021-early-horse-transport.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Morin, O. (2021). Graphic complexity in writing systems. *Cognition, 214,* 104771.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-morin-2021-graphic-complexity.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Kelly, P., Winters, J., **Miton, H.**, Morin, O. (2021) The predictable evolution of letter shapes: An emergent script of West Africa recapitulates historical change in writing systems. *Current Anthropology.*",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/kelly-2021-letter-shapes.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Wolf, T., Vesper, C., Knoblich, G., Sperber, D. (2020). Motor constraints influence cultural evolution of rhythm. *Proceedings of the Royal Society B: Biological Sciences, 287*(1937), 20202001.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-2020-motor-constraints-rhythm.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Sperber, D., Hernik, M. (2020). A Forward Bias in Human Profile-Oriented Portraits. *Cognitive Science, 44*(6), e12866.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-2020-forward-bias.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Morin, O. (2019). When iconicity stands in the way of abbreviation: No Zipfian effect for figurative signals. *Plos one, 14*(8), e0220793.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-morin-2019-iconicity.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Mercier, H., **Miton, H.** (2019). Utilizing simple cues to informational dependency. *Evolution and Human Behavior, 40*(3), 301–314.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/mercier-miton-2019-simple-cues.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Mercier, H., Majima, Y., **Miton, H.** (2018). Willingness to transmit and the spread of pseudoscientific beliefs. *Applied Cognitive Psychology, 32*(4), 499–505.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/mercier-2018-pseudoscientific-beliefs.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Morin, O., **Miton, H.** (2018). Detecting wholesale copying in cultural evolution. *Evolution and Human Behavior, 39*(4), 392–401.",
+    "links": [
+     {
+      "label": "Accepted manuscript PDF",
+      "url": "pdf/morin-miton-2018-wholesale-copying.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Charbonneau, M. (2018). Cumulative culture in the laboratory: methodological and theoretical challenges. *Proceedings of the Royal Society B: Biological Sciences, 285*(1879), 20180677.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5998114/pdf/rspb20180677.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "Van Leeuwen, F., Parren, N., **Miton, H.**, & Boyer, P. (2018). Individual choose-to-transmit decisions reveal little preference for transmitting negative or high-arousal content. *Journal of cognition and culture, 18*(1–2), 124–153.",
+    "links": [
+     {
+      "label": "Accepted manuscript PDF",
+      "url": "pdf/van-leeuwen-2018-transmission-preferences.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Mercier, H. (2015). Cognitive obstacles to pro-vaccination beliefs. *Trends in Cognitive Sciences, 19*(11), 633–636.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-mercier-2015-provaccination.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Claidière, N., Mercier, H. (2015). Universal cognitive mechanisms explain the cultural success of bloodletting. *Evolution and Human Behavior, 36*(4), 303–312.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-2015-bloodletting.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Commentaries",
+  "items": [
+   {
+    "ref": "Scott-Phillips, T., Tominaga, A., **Miton, H.** (2021) Ecological and psychological factors in the cultural evolution of music. *Behavioral and Brain Sciences, 44.*",
+    "links": [
+     {
+      "label": "Link to text",
+      "url": "https://www.proquest.com/docview/2577633953?fromopenview=true&pq-origsite=gscholar&sourcetype=Scholarly%20Journals"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.**, Sperber, D. (2018). Developmental and cultural factors in economic beliefs. *Behavioral and Brain Sciences, 41,* 39.",
+    "links": [
+     {
+      "label": "Link to text",
+      "url": "pdf/miton-sperber-2018-economic-beliefs.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Book chapters",
+  "items": [
+   {
+    "ref": "**Miton, H.** (2024) A tactful tradition. In M. Charbonneau (Ed.), *The Evolution of Techniques: Rigidity and Flexibility in Use, Transmission, and Innovation*. MIT Press.",
+    "links": [
+     {
+      "label": "PDF",
+      "url": "pdf/miton-2024-a-tactful-tradition.pdf"
+     }
+    ]
+   },
+   {
+    "ref": "**Miton, H.** (2024) Cultural attraction. *Oxford Handbook of Cultural Evolution*",
+    "links": [
+     {
+      "label": "Preprint",
+      "url": "https://www.psyarxiv.org/preprint/qs2et/v1"
+     }
+    ]
+   }
+  ]
+ }
+]

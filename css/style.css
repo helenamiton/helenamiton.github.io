@@ -1,0 +1,109 @@
+:root {
+  --font: "Farro", "Helvetica Neue", Arial, sans-serif;
+  --bg: #f0eeec;
+  --ink: #1a1a1a;
+  --link: #4a3b32;
+  --muted: #77726c;
+  --rule: #cfcac4;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.05rem/1.55 var(--font); -webkit-font-smoothing: antialiased; }
+
+a { color: var(--link); text-decoration: underline; text-underline-offset: .15em; }
+a:hover { color: var(--ink); }
+::selection { background: var(--ink); color: var(--bg); }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+
+.page { max-width: 1180px; margin: 0 auto; padding: 1.4rem 2rem 2rem; }
+
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .3rem 1.8rem; font-weight: 500; font-size: .98rem; }
+nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid transparent; }
+nav a:hover { border-color: var(--ink); }
+
+h1 { margin: 2.5rem 0 3.2rem; font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: .95; letter-spacing: -.035em; font-weight: 700; }
+
+/* each section: dashed rule, label left, content right */
+.row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 2rem; border-top: 1px dashed var(--rule); padding: 1.6rem 0 3.4rem; }
+.label h2 { margin: 0 0 1.4rem; font-size: 1.5rem; line-height: 1.15; font-weight: 700; }
+.portrait { display: block; width: 100%; max-width: 267px; height: auto; }
+/* title centred over the photo, on the same axis as the icon sections */
+#about .label { display: flex; flex-direction: column; align-items: center; align-self: start; text-align: center; }
+.icon { display: block; width: 130px; height: 130px; object-fit: contain; }
+/* icon sections: drawing on top, section name below, both on one centred axis */
+.label:has(.icon) { display: flex; flex-direction: column; align-items: center; align-self: start; text-align: center; }
+.label:has(.icon) h2 { order: 1; margin: .8rem 0 0; }
+.body { max-width: 50rem; }
+/* About me: start the text level with the top of the portrait (below the section title) */
+@media (min-width: 761px) { #about .body { padding-top: 2.9rem; } }
+.body p { margin: 0 0 1rem; }
+.lede { font-size: 1.7rem; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
+.note { font-weight: 700; color: var(--link); }
+
+/* clickable intro sentences and their suggested readings */
+.reading { cursor: pointer; text-decoration: underline dotted var(--link); text-decoration-thickness: 2px; text-underline-offset: .25em; }
+.reading:hover, .reading[aria-expanded="true"] { background: #e3ded8; }
+.body .hint { font-size: .82rem; color: var(--muted); }
+#readings { margin: 0 0 1.4rem; padding: .9rem 0 .2rem; border-top: 1px dashed var(--rule); border-bottom: 1px dashed var(--rule); }
+#readings[hidden] { display: none; }
+#readings h3 { font-size: .85rem; text-decoration: underline; margin: 0 0 .7rem; }
+#readings li { margin-bottom: .6rem; font-size: .92rem; line-height: 1.45; }
+
+h3 { margin: 2rem 0 .7rem; font-size: 1.25rem; line-height: 1.2; font-weight: 700; }
+h3:first-child { margin-top: 0; }
+h3 a { color: var(--ink); }
+.group { margin-bottom: 0; }
+.group h4 { margin: 2.2rem 0 .8rem; padding-top: 1rem; border-top: 1px dashed var(--rule); font-size: .85rem; font-weight: 700; text-decoration: underline; }
+.group.first h4 { margin-top: 0; padding-top: 0; border-top: 0; }
+.group[hidden] { display: none; }
+
+ul { margin: 0 0 1rem; padding-left: 1.3rem; list-style: square; }
+li { margin-bottom: .5rem; padding-left: .2rem; }
+ul.strong a { font-weight: 700; }
+
+.year { display: inline-block; margin: 0 0 .6rem; color: var(--ink); }
+
+/* publications: numbered like a reference list, grouped by category */
+.filters { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 1.6rem 0 1.4rem !important; font-size: .9rem; font-weight: 500; }
+.filters button { color: var(--muted); border-bottom: 2px solid transparent; }
+.filters button:hover { color: var(--ink); }
+.filters button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink); }
+#pubs h3 { font-size: 1rem; text-decoration: underline; margin: 2.2rem 0 1rem; }
+#pubs h3:first-child { margin-top: 0; }
+#pubs ol { list-style: none; counter-reset: p; margin: 0; padding: 0; }
+#pubs li { counter-increment: p; position: relative; padding: 0 0 0 2.4rem; margin: 0 0 .9rem; font-size: 1rem; line-height: 1.5; }
+#pubs li::before { content: counter(p); position: absolute; left: 0; top: .05rem; width: 1.7rem; text-align: right; font-size: .8rem; color: var(--muted); }
+#pubs b { font-weight: 700; }
+
+footer { display: flex; justify-content: space-between; border-top: 1px dashed var(--rule); padding-top: .9rem; font-size: .8rem; color: var(--muted); }
+footer a { color: inherit; }
+
+@media (max-width: 760px) {
+  .page { padding: 1rem 1.1rem 1.5rem; }
+  nav { justify-content: flex-start; }
+  h1 { margin: 2.5rem 0 3rem; }
+  .row { grid-template-columns: 1fr; gap: .4rem; padding-bottom: 2.5rem; }
+  .label h2 { margin-bottom: 1rem; }
+  .portrait { max-width: 200px; margin-bottom: 1.2rem; }
+  .icon { width: 96px; height: 96px; }
+  .label:has(.icon) { margin-bottom: 1rem; }
+  .label:has(.icon) h2 { margin-top: .7rem; margin-bottom: 0; }
+  .lede { font-size: 1.4rem; }
+  /* easier to tap with a thumb */
+  nav { row-gap: 0; }
+  nav a { padding: .45rem 0; }
+  .filters { row-gap: 0; }
+  .filters button { padding: .45rem 0; }
+}
+
+/* paper plane: lives in a reserved gutter on the right, never over the text */
+#sky, #plane { display: none; }
+@media (min-width: 1100px) {
+  .page { padding-right: 6.5rem; }
+  #sky { display: block; position: absolute; top: 0; left: 0; width: 100%; pointer-events: none; overflow: hidden; color: var(--ink); z-index: 1; }
+  #trail { position: absolute; top: 0; overflow: visible; opacity: .5; }
+  #plane { display: block; position: absolute; top: 0; left: 0; width: 46px; height: 42px; will-change: transform; }
+  #plane svg { display: block; }
+}
+body { position: relative; }

@@ -1,2 +1,6 @@
 _site/
+.claude/
+.bundle/
 
+# private source material: papers, screenshots, original images (never uploaded)
+source/
